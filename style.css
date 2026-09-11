@@ -1,0 +1,22 @@
+body{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+.menu-item{
+    font-size: 18px;
+}
+.marca{
+    font-size: 32px;
+}
+
+.linha-baixo{
+    display: flex;
+    gap: 50px;
+}
+
+.icones {
+    display:flex;
+    gap: 15px;
+}

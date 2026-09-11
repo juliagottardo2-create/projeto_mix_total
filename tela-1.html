@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tela 1</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <style>
+.kkk {
+  gap: 150px;
+}
+body {
+  background-color: rgb(255, 246, 239);
+}
+.marca {
+  font-size: 55px;
+  color: rgb(227, 101, 11);
+  font-weight: bold;
+  padding: 15px 50px;
+}
+.topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 10px 40px;
+  width: 100%;
+}
+
+.container-pesquisa {
+  flex: 1;               
+  display: flex;
+  justify-content: center;     
+  max-width: 600px;            
+  margin: 0 auto;             
+}
+#carouselExample {
+  padding: 20px;
+}
+.carousel-inner {
+  
+  border-radius: 8px;
+}
+.barra-pesquisa {
+  width: 100%;
+  height: 45px;
+  padding: 0 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.icones {
+  display: flex;
+  gap: 15px;
+}
+.linha-baixo {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 0px 40px;             
+  font-weight: bold;
+}
+.menu-item {
+  font-size: 18px;
+  cursor: pointer;
+}
+.carousel-item img {
+  width: 100%;
+  height: auto;         
+  display: block;
+}
+.card-img-top {
+  height: 200px;
+  object-fit: contain;
+}
+.ofertas, .variedades {
+  color: rgb(223, 101, 13);
+  padding: 15px 50px;
+}
+.frete {
+  color: green;
+}
+.botao{
+  color:cornsilk;
+  background-color:chocolate;
+}
+.linha-1{
+  display: flex;
+  gap: 10px;
+}
+.caixa-1{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;         
+  font-weight: bold;
+  padding: 10px 100px;
+}
+.caixa-2{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 50px;         
+  font-weight: bold;
+  padding: 10px 0;
+}
+ícone-íon {
+   font-size : 64px ;
+}
+.menu-item {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+}
+.linha-2{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
+.footer{
+  font-size: 20px;
+}
+header{
+  background-color: rgb(255, 230, 211);
+}
+.botao {
+    display: inline-block;
+    background-color: #e65c00; 
+    color: #ffffff;            
+    padding: 10px 20px;        
+    text-decoration: none;    
+    border-radius: 6px;        
+    font-weight: bold;         
+    font-size: 16px;
+}
+.botao-detalhes{
+  padding-left: 45px;
+}
+</style>
+</head>
+<body>
+<header>
+    <div class="topo">
+    <div class="marca">Mix Total</div>
+    <div class="container-pesquisa">
+      <input type="search" class="barra-pesquisa" placeholder="O que você procura?">
+      <button class="botao" type="button">Buscar</button>
+    </div>
+</div>
+<br>
+     <div class="linha-baixo">
+      <div class="caixa-1">
+      <div class="linha-1">
+            <span class="menu-item">Categorias</span>
+            <ion-icon size="large" name="chevron-down-outline"></ion-icon>
+            </div>
+            <div class="linha-2">
+            <span class="menu-item">Ofertas</span>
+            </div>
+            <div class="linha-3">
+            <span class="menu-item">Histórico</span>
+            </div>
+            <div class="linha-4">
+            <span class="menu-item">Cupons</span>
+            </div>
+            <div class="linha-5">
+            <span class="menu-item">Moda</span>
+            </div>
+          </div>
+        <div class="caixa-2">
+          <div class="linha-1">
+            <span class="menu-item">Compras</span>
+            </div>
+          <div class="linha-2">
+            <span class="menu-item">Favoritos</span>
+            <ion-icon size="large" name="chevron-down-outline"></ion-icon>
+            </div>
+            <div class="linha-3">
+            <ion-icon size="large" name="notifications-outline"></ion-icon>
+            </div>
+            <div class="linha-4">
+            <ion-icon size="large" name="cart-outline"></ion-icon>
+            </div>
+        </div>
+      </div>
+</header>
+<main>
+
+  <div id="carouselExample" class="carousel slide carousel-dark" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="imagens/imagem_banner.png" class="d-block w-100" alt="Banner 1">
+      </div>
+    </div>
+    
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Próximo</span>
+  </button>
+</div>
+<br>
+<h3 class="variedades">NA MIX TOTAL TAMBÉM TEM</h3>
+<br>
+<div class="d-flex justify-content-center kkk">
+  
+  <div class="d-flex flex-column align-items-center text-center">
+    <img src="imagens/cachorro.png" class="rounded-circle" style="object-fit: cover;" alt="cachorro" width="180" height="180">
+    <p class="mt-2 fw-bold">CÃES</p>
+  </div>
+  
+  <div class="d-flex flex-column align-items-center text-center">
+    <img src="imagens/gato.jpg" class="rounded-circle" style="object-fit: cover;" alt="gatos" width="180" height="180">
+    <p class="mt-2 fw-bold">GATOS</p>
+  </div>
+  <div class="d-flex flex-column align-items-center text-center">
+    <img src="imagens/passaros.jpg" class="rounded-circle" style="object-fit: cover;" alt="passaros" width="180" height="180">
+    <p class="mt-2 fw-bold">AVES</p>
+  </div>
+  
+  <div class="d-flex flex-column align-items-center text-center">
+    <img src="imagens/cavalo.jpg" class="rounded-circle" style="object-fit: cover;" alt="cavalo" width="180" height="180">
+    <p class="mt-2 fw-bold">AGRO</p>
+  </div>
+</div>
+<br>
+<section >
+  <h2 class="ofertas">OFERTAS DO DIA</h2>
+  
+  <div class="container-fluid px-5 mt-4">
+    
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-2">
+      
+      <div class="col">
+        <div class="card h-100">
+          <img src="imagens/areia_sanitaria.png" class="card-img-top" alt="Produto 1">
+          <div class="card-body">
+            <h5 class="card-title">Areia Mimo Cat 4Kg</h5>
+            <h3 class="card-text">R$ 25,50</h3>
+            <h4 class="frete">Frete grátis</h4>
+          </div>
+        </div>
+      </div>
+      
+      
+      <div class="col">
+        <div class="card h-100">
+          <img src="imagens/cama_suspensa.jpg" class="card-img-top" alt="Produto 2">
+          <div class="card-body">
+            <h5 class="card-title">Cama Suspensa Cachorro Grande</h5>
+            <h3 class="card-text">R$ 155,19</h3>
+            <h4 class="frete">Frete grátis</h4>
+          </div>
+        </div>
+      </div>
+      
+      
+      <div class="col">
+        <div class="card h-100">
+          <img src="imagens/zoetis_simparic.jpg" class="card-img-top" alt="Produto 3">
+          <div class="card-body">
+            <h5 class="card-title">Zoetis Simparic Antipulgas Cães 1,3 a 2,5kg</h5>
+            <h3 class="card-text">R$ 69,90</h3>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col">
+        <div class="card h-100">
+          <img src="imagens/cama_calopsita.png" class="card-img-top" alt="Produto 4">
+          <div class="card-body">
+            <h5 class="card-title">Cabana Toca Casinha Suspensa P/ Calopsitas E Aves Diversas L</h5>
+            <h3 class="card-text">R$ 56,91</h3>
+            <h4 class="frete">Frete grátis</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<br>
+<div class="botao-detalhes">
+<a href="tela-2.html" class="botao">Ver detalhes do produto</a>
+</div>
+</main>
+<br>
+<footer class="footer">
+  © 2026 Mix Total. Página de referência criada apenas para fins didáticos.
+</footer>
+
+<script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+</body>
+</html>

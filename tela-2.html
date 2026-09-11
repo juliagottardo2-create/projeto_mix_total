@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tela 2</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+
+body {
+  background-color: rgb(255, 246, 239);
+}
+.marca {
+  font-size: 55px;
+  color: rgb(227, 101, 11);
+  font-weight: bold;
+  padding: 15px 50px;
+}
+.topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 10px 40px;
+  width: 100%;
+}
+
+.container-pesquisa {
+  flex: 1;               
+  display: flex;
+  justify-content: center;     
+  max-width: 600px;            
+  margin: 0 auto;             
+}
+
+.barra-pesquisa {
+  width: 100%;
+  height: 45px;
+  padding: 0 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.icones {
+  display: flex;
+  gap: 15px;
+}
+.linha-baixo {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 0px 40px;             
+  font-weight: bold;
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: contain;
+}
+.ofertas, .variedades {
+  color: rgb(223, 101, 13);
+  padding: 15px 50px;
+}
+.frete {
+  color: green;
+}
+.botao{
+  color:cornsilk;
+  background-color:chocolate;
+}
+.linha-1{
+  display: flex;
+  gap: 10px;
+}
+.caixa-1{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;         
+  font-weight: bold;
+  padding: 10px 100px;
+}
+.caixa-2{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 50px;         
+  font-weight: bold;
+  padding: 10px 0;
+}
+ícone-íon {
+   tamanho-da-fonte : 64px ;
+}
+.menu-item {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+}
+.linha-2{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
+.meio-pagamento{
+    color:rgb(108, 108, 242);
+}
+.container-compra{
+    display: flex;
+    align-items: center;
+    padding: 15px ;
+}
+.descricao-imagem{
+    width: 100%;
+    justify-content: center;
+}
+.footer{
+  font-size: 20px;
+}
+.estrelas{
+    font-size: 25px;
+    color:rgb(108, 108, 242);
+}
+.novo{
+    color:rgb(100, 96, 96);
+    font-size: 23px;
+}
+.imagem-cabana-calopsita{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+header{
+    background-color: rgb(255, 230, 211);
+}
+.botao {
+    display: inline-block;
+    background-color: #e65c00; 
+    color: #ffffff;            
+    padding: 10px 20px;        
+    text-decoration: none;    
+    border-radius: 6px;        
+    font-weight: bold;         
+    font-size: 16px;
+}
+.botao-detalhes{
+  padding-left: 45px;
+}
+
+</style>
+</head>
+<body>
+<header>
+    <div class="topo">
+      <div class="marca">Mix Total</div>
+        <div class="container-pesquisa">
+            <input type="search" class="barra-pesquisa" placeholder="O que você procura?">
+            <button class="botao" type="button">Buscar</button>
+     </div>
+  </div>
+
+<br>
+     <div class="linha-baixo">
+      <div class="caixa-1">
+      <div class="linha-1">
+            <span class="menu-item">Categorias</span>
+            <ion-icon size="large" name="chevron-down-outline"></ion-icon>
+            </div>
+            <div class="linha-2">
+            <span class="menu-item">Ofertas</span>
+            </div>
+            <div class="linha-3">
+            <span class="menu-item">Histórico</span>
+            </div>
+            <div class="linha-4">
+            <span class="menu-item">Cupons</span>
+            </div>
+            <div class="linha-5">
+            <span class="menu-item">Moda</span>
+            </div>
+          </div>
+        <div class="caixa-2">
+          <div class="linha-1">
+            <span class="menu-item">Compras</span>
+            </div>
+          <div class="linha-2">
+            <span class="menu-item">Favoritos</span>
+            <ion-icon size="large" name="chevron-down-outline"></ion-icon>
+            </div>
+            <div class="linha-3">
+            <ion-icon size="large" name="notifications-outline"></ion-icon>
+            </div>
+            <div class="linha-4">
+            <ion-icon size="large" name="cart-outline"></ion-icon>
+            </div>
+        </div>
+        </div>
+</header>
+<main>
+  <div class="container-compra">
+    <div class="imagem-cabana-calopsita">
+      <img src="imagens/cama_calopsita.png"
+      style="height: 700px;">
+    </div>
+    <div class="descricao-imagem">
+      <p class="novo">Novo | +100 vendidos</p>
+      <h2>Cabana Toca Casinha Suspensa P/ Calopsitas E Aves Diversas L</h2>
+      <div class="estrelas">
+        <ion-icon name="star"></ion-icon>
+        <ion-icon name="star"></ion-icon>
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star-half"></ion-icon>
+              </div>
+            <h1>R$ 56,91</h1>
+            <h4>12x R$5,60</h4>
+            <h5 class="meio-pagamento">Ver meios de pagamento</h5>
+            <br>
+            <h4>Cor:Amarela</h4>
+          </div>
+        </div>
+    <section >
+          <h2 class="ofertas">Quem comprou esse produto também comprou</h2>
+          
+          <div class="container-fluid px-5 mt-4">
+            
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-2">
+              
+              <div class="col">
+                <div class="card h-100">
+                  <img src="imagens/areia_sanitaria.png" class="card-img-top" alt="Produto 1">
+                  <div class="card-body">
+                    <h5 class="card-title">Areia Mimo Cat 4Kg</h5>
+                    <h3 class="card-text">R$ 25,50</h3>
+                    <h4 class="frete">Frete grátis</h4>
+                  </div>
+                </div>
+              </div>
+              
+              
+              <div class="col">
+                <div class="card h-100">
+                  <img src="imagens/cama_suspensa.jpg" class="card-img-top" alt="Produto 2">
+                  <div class="card-body">
+          <h5 class="card-title">Cama Suspensa Cachorro Grande</h5>
+          <h3 class="card-text">R$ 155,19</h3>
+          <h4 class="frete">Frete grátis</h4>
+        </div>
+      </div>
+    </div>
+    
+
+    <div class="col">
+      <div class="card h-100">
+        <img src="imagens/zoetis_simparic.jpg" class="card-img-top" alt="Produto 3">
+        <div class="card-body">
+          <h5 class="card-title">Zoetis Simparic Antipulgas Cães 1,3 a 2,5kg</h5>
+          <h3 class="card-text">R$ 69,90</h3>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col">
+      <div class="card h-100">
+        <img src="imagens/cama_calopsita.png" class="card-img-top" alt="Produto 4">
+        <div class="card-body">
+          <h5 class="card-title">Cabana Toca Casinha Suspensa P/ Calopsitas E Aves Diversas L</h5>
+          <h3 class="card-text">R$ 56,91</h3>
+          <h4 class="frete">Frete grátis</h4>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+<br>
+<div class="botao-detalhes">
+<a href="tela-1.html" class="botao">Voltar para página inicial</a>
+</div>
+</main>
+<br>
+
+<footer class="footer">
+  © 2026 Mix Total. Página de referência criada apenas para fins didáticos.
+</footer>
+
+<script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
