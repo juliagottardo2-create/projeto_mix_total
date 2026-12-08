@@ -1,0 +1,1 @@
+Projeto acadêmico desenvolvido na disciplina de Desenvolvimento Web, com as telas do site "Mix Total" construídas em HTML e CSS. Este foi meu primeiro projeto feito inteiramente à mão, sem uso de frameworks ou geradores de código, com foco em praticar a estruturação de páginas e estilização diretamente em HTML/CSS.
